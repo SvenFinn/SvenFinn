@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Fabian Kast, 22, a software developer working with **HTML, Python, Rust, and React**.  
+I'm Fabian Kast, 23, a software developer working with **HTML, Python, Rust, and React**.  
 I focus on modern web development and enjoy creating personal and open-source projects.
 
 ---
@@ -27,4 +27,4 @@ Here are some of my notable projects:
 ---
 
 <br>
-P.S. If you see this and it's 2027, please remind me to update my age 🙂
+P.S. If you see this and it's 2028, please remind me to update my age 🙂
